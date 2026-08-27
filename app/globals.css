@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f3e9d7;
+  --paper-2: #efe3cc;
+  --card: #fbf6ea;
+  --ink: #2a2118;
+  --ink-muted: #6b5c4a;
+  --rule: #d4c4a8;
+  --sienna: #7a3e2e;
+  --ultramarine: #1e3a5f;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-rule: var(--rule);
+  --color-sienna: var(--sienna);
+  --color-ultramarine: var(--ultramarine);
+  --font-sans: var(--font-ui);
+  --font-serif: var(--font-display);
+}
+
+html,
+body {
+  min-height: 100%;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  background-image:
+    radial-gradient(rgba(80, 50, 20, 0.035) 0.6px, transparent 0.8px),
+    linear-gradient(180deg, #f7efe0 0%, #f3e9d7 40%, #efe3cc 100%);
+  background-size: 3px 3px, 100% 100%;
+  font-family: var(--font-ui), ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-display), ui-serif, Georgia, serif;
+}
+
+.pigment {
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.08em;
+}
+
+button:not(.chip),
+a,
+select,
+textarea,
+input:not([type="checkbox"]):not([type="color"]) {
+  min-height: 44px;
+}
+
+.chip {
+  min-height: 2rem;
+}
